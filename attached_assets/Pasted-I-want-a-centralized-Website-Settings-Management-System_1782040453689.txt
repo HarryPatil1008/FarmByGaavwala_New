@@ -1,0 +1,119 @@
+I want a centralized Website Settings Management System in the Admin Panel.
+
+Requirements:
+
+Create a "Website Settings" section in the Admin Panel where the admin can manage the following details:
+
+### Contact Information
+
+* Company Name
+* Phone Number
+* WhatsApp Number
+* Email Address
+* Support Email Address
+* Full Address
+* City
+* State
+* Pincode
+* Google Maps Link
+
+### Social Media Links
+
+* Facebook URL
+* Instagram URL
+* YouTube URL
+* X (Twitter) URL
+* LinkedIn URL
+* WhatsApp Chat Link
+
+### Dynamic Website Integration
+
+The following sections should automatically use the data from Website Settings:
+
+#### Get In Touch Section
+
+* Phone Number
+* WhatsApp Number
+* Email Address
+* Address
+
+#### Website Footer
+
+* Phone Number
+* Email Address
+* Address
+* Social Media Links
+
+#### Contact Us Page
+
+* Phone Number
+* WhatsApp Number
+* Email Address
+* Address
+* Google Maps Location
+
+### Runtime Updates
+
+If the admin updates any contact information from the Admin Panel and clicks Save:
+
+Example:
+
+* Change Phone Number
+* Change WhatsApp Number
+* Change Email Address
+* Change Address
+
+The changes should immediately reflect across the entire website without requiring any code changes.
+
+The updated information should automatically appear in:
+
+* Footer
+* Get In Touch Section
+* Contact Us Page
+* Order Confirmation Emails
+* Invoice PDFs
+* Customer Support Sections
+* WhatsApp Contact Buttons
+
+### Additional Features
+
+* Enable/Disable individual contact methods
+
+  * Show/Hide Phone Number
+  * Show/Hide WhatsApp
+  * Show/Hide Email
+  * Show/Hide Address
+
+* Copy-to-clipboard buttons for contact information.
+
+### Database Requirements
+
+Store all website settings in a dedicated settings table.
+
+Example Fields:
+
+* company_name
+* phone_number
+* whatsapp_number
+* email
+* support_email
+* address
+* city
+* state
+* pincode
+* google_maps_url
+* facebook_url
+* instagram_url
+* youtube_url
+* twitter_url
+* linkedin_url
+
+### Technical Requirements
+
+* Single source of truth for all contact information.
+* Runtime updates without code modifications.
+* Responsive UI.
+* Validation for phone numbers, emails, and URLs.
+* Integrate with existing Admin Panel and website components.
+
+The website should always display the latest contact information saved in the Admin Panel Settings.

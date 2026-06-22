@@ -1,0 +1,208 @@
+Implement a complete Manufacturing, Inventory, Vendor, and Raw Material Management System in the Admin Panel for a food products business.
+
+### 1. Manufacturing Date Tracking
+
+Add manufacturing information to products and inventory batches.
+
+Features:
+
+* Manufacturing Date
+* Production Batch Creation
+* Batch Quantity
+* Product Name
+* Flavor/Variant
+* Notes
+
+Requirements:
+
+* Every inventory batch must store its manufacturing date.
+* Admin should be able to view manufacturing dates from product and inventory pages.
+* Show batch age in days.
+* Allow filtering products by manufacturing date range.
+
+---
+
+### 2. Expiry Date Tracking
+
+Add expiry management for all manufactured products.
+
+Features:
+
+* Expiry Date
+* Shelf Life Calculation
+* Days Remaining Until Expiry
+* Expired Product Detection
+
+Requirements:
+
+* Automatically calculate expiry dates based on manufacturing date and shelf life.
+* Highlight products nearing expiry.
+* Highlight expired products.
+* Generate expiry alerts in the dashboard.
+* Allow filtering by expiry date range.
+
+Dashboard Widgets:
+
+* Products Expiring Soon
+* Expired Products
+* Total Expiring Inventory
+
+---
+
+### 3. Batch Number Management
+
+Implement complete batch tracking.
+
+Features:
+
+* Auto Generate Batch Number
+* Custom Batch Number Support
+* Batch Creation Date
+* Batch Quantity
+* Manufacturing Date
+* Expiry Date
+* Current Stock
+
+Requirements:
+
+* Every product stock entry must belong to a batch.
+* Admin should be able to search by batch number.
+* Show batch-wise inventory.
+* Show batch-wise sales reports.
+* Track stock movement by batch.
+
+Example Batch Number:
+
+* FGW-2026-001
+* FGW-2026-002
+
+---
+
+### 4. Vendor Management
+
+Create a dedicated Vendor Management section.
+
+Vendor Information:
+
+* Vendor Name
+* Company Name
+* Contact Person
+* Mobile Number
+* Email Address
+* GST Number
+* Address
+* City
+* State
+* Pincode
+* Notes
+
+Features:
+
+* Add Vendor
+* Edit Vendor
+* Delete Vendor
+* View Vendor Details
+* Search Vendors
+* Vendor Purchase History
+
+Reports:
+
+* Total Purchases from Vendor
+* Outstanding Payments
+* Purchase Frequency
+
+---
+
+### 5. Raw Material Purchase Tracking
+
+Create a complete raw material purchase management system.
+
+Raw Material Fields:
+
+* Material Name
+* Category
+* Unit (Kg, Gram, Packet, Liter, etc.)
+* Current Stock
+* Minimum Stock Level
+* Vendor
+* Cost Price
+
+Purchase Entry Fields:
+
+* Vendor Name
+* Invoice Number
+* Purchase Date
+* Material Name
+* Quantity Purchased
+* Unit Price
+* Total Amount
+* GST Amount
+* Final Amount
+* Notes
+
+Features:
+
+* Add Purchase Entry
+* Edit Purchase Entry
+* Delete Purchase Entry
+* View Purchase History
+* Track Vendor-wise Purchases
+* Track Material-wise Purchases
+
+Inventory Features:
+
+* Automatically increase raw material stock after purchase.
+* Show current stock levels.
+* Low stock alerts.
+* Out of stock alerts.
+* Stock movement history.
+
+Reports:
+
+* Daily Purchase Report
+* Monthly Purchase Report
+* Yearly Purchase Report
+* Vendor-wise Purchase Report
+* Material-wise Purchase Report
+* Total Purchase Cost Report
+
+---
+
+### Dashboard Integration
+
+Add dashboard cards for:
+
+* Total Vendors
+* Total Raw Materials
+* Low Stock Raw Materials
+* Products Expiring Soon
+* Expired Products
+* Total Purchase Cost
+* Recent Purchases
+
+---
+
+### Export Features
+
+Allow exporting:
+
+* Vendor List
+* Purchase Reports
+* Raw Material Inventory
+* Batch Reports
+
+Formats:
+
+* Excel (.xlsx)
+* CSV (.csv)
+* PDF (.pdf)
+
+---
+
+### Requirements
+
+* Fully responsive design for mobile, tablet, laptop, and desktop.
+* Proper validation for all forms.
+* Search, filter, and pagination support.
+* Modern Admin UI with tables, reports, and analytics.
+* Maintain complete audit history for inventory, purchases, vendors, and batches.

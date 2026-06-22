@@ -1,0 +1,158 @@
+Implement a Complete Inventory-Based Stock Control System.
+
+IMPORTANT:
+
+* Do NOT change existing backend APIs unnecessarily.
+* Do NOT break existing functionality.
+* Integrate with the current inventory management system.
+* Stock quantity must always be synchronized with inventory.
+
+Stock Status Logic:
+
+1. In Stock
+
+* If stock quantity is greater than Low Stock Threshold.
+* Show:
+  "In Stock"
+* Green badge.
+* Customer can Add to Cart.
+* Customer can Buy Now.
+
+2. Low Stock
+
+* If stock quantity is below the configured threshold (Example: 10 units).
+* Show:
+  "Only Few Left"
+  "Hurry! Limited Stock Available"
+  "Only X Items Remaining"
+* Orange badge.
+* Customer can still Add to Cart.
+* Customer can still Buy Now.
+* Show urgency message.
+
+Example:
+Only 5 Items Left
+Hurry! Order Soon
+
+3. Out of Stock
+
+* If stock quantity = 0
+
+Show:
+
+* Out of Stock Badge
+* Out of Stock Label on Product Card
+* Out of Stock Label on Product Details Page
+
+When Product is Out of Stock:
+
+* Disable Add to Cart Button
+* Disable Buy Now Button
+* Disable Quantity Selector
+* Prevent Checkout
+* Prevent Direct API Purchase
+* Prevent Cart Addition
+* Show message:
+
+"This Product is Currently Out of Stock"
+
+* Replace Add To Cart button with:
+
+Notify Me When Available
+
+or
+
+Out Of Stock
+
+Inventory Deduction Rules:
+
+1. When Order is Confirmed:
+
+* Reduce inventory automatically.
+
+2. When Order is Cancelled:
+
+* Restore inventory automatically.
+
+3. When Order is Refunded:
+
+* Restore inventory automatically.
+
+4. When Admin Updates Stock:
+
+* Product availability should update instantly.
+
+Admin Features:
+
+1. Inventory Dashboard
+
+* Current Stock
+* Low Stock Products
+* Out of Stock Products
+* Stock Alerts
+
+2. Low Stock Alerts
+
+* Show warning in Admin Dashboard.
+* Highlight products with low stock.
+
+3. Out of Stock Alerts
+
+* Show critical alert in dashboard.
+* Show total out of stock products count.
+
+4. Restock Feature
+
+* Admin can increase stock.
+* Product becomes available automatically after restock.
+
+5. Bulk Stock Update
+
+* Update multiple products at once.
+
+Product Listing Page:
+
+Display badges:
+
+Green:
+"In Stock"
+
+Orange:
+"Only Few Left"
+
+Red:
+"Out of Stock"
+
+Product Details Page:
+
+Display:
+
+* Available Quantity
+* Stock Status
+* Low Stock Warning
+* Out of Stock Message
+
+Cart Validation:
+
+Before Checkout:
+
+* Recheck latest inventory.
+* Prevent purchase if stock becomes unavailable.
+* Show proper error message.
+
+Security Rules:
+
+* Customer cannot bypass stock validation.
+* Customer cannot purchase out-of-stock products.
+* Customer cannot add unavailable products to cart.
+* Inventory validation must happen on both frontend and backend.
+
+Final Goal:
+
+If stock is low, automatically show:
+"Only Few Left" or "Only X Items Remaining".
+
+If stock becomes zero, automatically show:
+"Out of Stock".
+
+Customers must not be able to Add to Cart, Buy Now, or Checkout until the Admin restocks the product. Once the Admin updates inventory, the product should automatically become available again across the entire website.

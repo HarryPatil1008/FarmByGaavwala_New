@@ -1,0 +1,152 @@
+Redesign my entire frontend using the visual style, layout inspiration, spacing, typography, responsiveness, and premium user experience of FarmDidi.
+
+IMPORTANT:
+- Do NOT change any backend code.
+- Do NOT modify APIs.
+- Do NOT change database schema.
+- Do NOT change authentication logic.
+- Do NOT change business logic.
+- Do NOT change inventory calculations.
+- Do NOT change order workflows.
+- Do NOT change category management logic.
+- Do NOT change product management logic.
+- Do NOT remove or break any existing functionality.
+- Keep all existing routes, API integrations, and backend connections exactly as they are.
+
+My requirement is ONLY a frontend/UI redesign.
+
+Create a modern premium Indian D2C ecommerce experience inspired by FarmDidi while preserving my own branding, logo, products, and functionality.
+
+Frontend Requirements:
+
+1. Overall Design
+- Premium and professional appearance
+- Clean modern layout
+- Mobile-first responsive design
+- Soft shadows
+- Rounded corners
+- Smooth animations
+- Consistent spacing
+- Professional typography
+- High-quality user experience
+
+2. Navigation
+- Modern sticky navbar
+- Mobile hamburger menu
+- Search bar
+- User profile dropdown
+- Cart icon with badge
+- Smooth hover effects
+- Responsive navigation
+
+3. Homepage
+- Premium hero section
+- Modern banners
+- Featured products section
+- Categories section
+- Why Choose Us section
+- Customer trust section
+- Testimonials section
+- Professional footer
+- Smooth scrolling experience
+
+4. Product Pages
+- Modern product cards
+- Premium image gallery
+- Quick view option
+- Better product information hierarchy
+- Attractive pricing section
+- Responsive product grid
+- Wishlist-ready design
+
+5. Category Pages
+- Modern category cards
+- Attractive category banners
+- Filtering UI
+- Search UI
+- Better navigation between categories
+
+6. Dashboard
+- Premium admin dashboard
+- Modern KPI cards
+- Analytics widgets
+- Clean statistics layout
+- Better information hierarchy
+- Professional visual design
+
+7. Product Management
+- Modern table design
+- Better product forms
+- Premium image upload UI
+- Search and filter options
+- Responsive management screens
+
+8. Inventory Management
+- Low stock indicators
+- Modern inventory tables
+- Stock status badges
+- Better visual presentation
+- Professional inventory dashboard
+
+9. Order Management
+- Premium order listing
+- Modern status badges
+- Order timeline UI
+- Better order detail pages
+- Professional workflow visualization
+
+10. Forms
+- Modern input fields
+- Floating labels
+- Better validation UI
+- Premium buttons
+- Responsive layouts
+- User-friendly error messages
+
+11. Tables
+- Sticky headers
+- Search functionality
+- Sorting indicators
+- Pagination
+- Responsive table design
+- Modern styling
+
+12. UI Component Library
+Create reusable components:
+- Buttons
+- Cards
+- Inputs
+- Select dropdowns
+- Modals
+- Toast notifications
+- Tabs
+- Tooltips
+- Badges
+- Pagination
+- Loaders
+- Skeleton loading states
+
+13. Animations
+- Smooth page transitions
+- Hover effects
+- Loading animations
+- Micro-interactions
+- Modern UX animations
+
+14. Responsiveness
+- Desktop optimized
+- Laptop optimized
+- Tablet optimized
+- Mobile optimized
+- Consistent experience across all devices
+
+15. Code Quality
+- Clean code structure
+- Reusable components
+- Maintainable styling
+- Organized folder structure
+- Performance optimized frontend
+
+FINAL INSTRUCTION:
+
+Keep every existing functionality exactly the same. Preserve all backend integrations and business logic. Only transform the frontend into a premium, modern, professional D2C ecommerce experience inspired by FarmDidi with improved UI, UX, responsiveness, visual hierarchy, and user engagement.

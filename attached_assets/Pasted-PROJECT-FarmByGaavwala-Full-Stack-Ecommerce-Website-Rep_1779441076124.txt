@@ -1,0 +1,165 @@
+PROJECT: FarmByGaavwala Full Stack Ecommerce Website (Replit AI)
+
+==================================================
+IMPORTANT INSTRUCTION
+==================================================
+
+I will provide a LOGO file for “FarmByGaavwala”.
+
+You must:
+- Use this logo across the entire website
+- Properly integrate it in all required places
+- Adjust UI layout wherever needed so logo looks premium and clean
+- Ensure branding consistency everywhere
+
+==================================================
+LOGO USAGE RULES
+==================================================
+
+Place the logo in:
+
+1. NAVBAR
+- Replace text brand name with logo OR combine logo + name
+- Keep logo left side
+- Make it clearly visible and premium
+- Add proper padding and alignment
+
+2. FOOTER
+- Use logo in brand section
+- Maintain proper size (smaller than navbar)
+- Add short brand tagline below logo
+
+3. LOGIN / SIGNUP PAGES
+- Show logo at top center
+- Keep it clean and minimal
+
+4. ADMIN PANEL
+- Use logo in sidebar header
+- Keep consistent branding
+
+5. LOADING SCREEN (if possible)
+- Show logo animation in center
+
+6. FAVICON
+- Convert logo into favicon
+
+7. EMAIL / RECEIPT UI (if exists)
+- Use logo at top header
+
+==================================================
+DESIGN REQUIREMENTS
+==================================================
+
+The website design must remain:
+
+STYLE:
+- Premium Indian organic ecommerce brand
+- Inspired by FarmDidi aesthetic
+- Earthy, emotional, rural + modern fusion
+
+COLORS:
+- Haldi Yellow
+- Leaf Green
+- Mud Brown
+- Jute Beige
+- Off White
+
+UI STYLE:
+- Clean modern ecommerce UI
+- Rounded cards
+- Soft shadows
+- Smooth animations
+- Mobile-first responsive design
+
+==================================================
+DO NOT CHANGE (VERY IMPORTANT)
+==================================================
+
+Keep ALL backend unchanged:
+- APIs
+- Database
+- Authentication
+- Cart logic
+- Wishlist logic
+- Order system
+- Admin backend logic
+
+Only frontend + branding integration should be updated.
+
+==================================================
+LOGO INTEGRATION RULES
+==================================================
+
+- Do NOT stretch or distort logo
+- Maintain aspect ratio always
+- Use proper spacing around logo (padding)
+- Ensure visibility in light and dark sections
+- Use high-quality rendering (no blur)
+- Optimize size for performance
+
+==================================================
+NAVBAR DESIGN UPDATE
+==================================================
+
+Navbar should be:
+
+Left:
+- FarmByGaavwala LOGO
+
+Center:
+- Home
+- Shop
+- Categories
+- About
+- Contact
+
+Right:
+- Search icon
+- Wishlist
+- Cart
+- Login/Register
+
+Sticky navbar with smooth shadow on scroll.
+
+==================================================
+BRAND FEEL
+==================================================
+
+The website should feel like:
+- Premium Indian organic brand
+- Emotional farmer connection
+- Trusted rural-to-urban ecommerce
+- Modern but rooted in Indian culture
+
+Inspired by:
+:contentReference[oaicite:0]{index=0}
+
+==================================================
+PAGES TO UPDATE WITH LOGO
+==================================================
+
+- Home page
+- Product pages
+- Cart page
+- Checkout page
+- Login/Signup pages
+- User dashboard
+- Admin dashboard
+- All modals/popups
+
+==================================================
+FINAL OUTPUT EXPECTATION
+==================================================
+
+Generate:
+- Updated frontend code with logo integrated everywhere
+- Proper UI adjustments for branding consistency
+- Responsive design improvements if required
+- Clean reusable component structure
+- No backend changes at all
+
+==================================================
+GOAL
+==================================================
+
+Make “FarmByGaavwala” look like a REAL premium Indian organic ecommerce brand with strong branding identity, where logo is consistently and beautifully integrated across the entire platform.

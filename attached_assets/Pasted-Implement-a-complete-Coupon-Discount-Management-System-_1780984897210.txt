@@ -1,0 +1,123 @@
+Implement a complete Coupon & Discount Management System and Bulk Product Import/Export feature in the Admin Panel.
+
+### Coupon & Discount Management
+
+Create a dedicated Coupons section in the Admin Panel with the following functionality:
+
+#### Create Coupon
+
+* Coupon Code (unique)
+* Coupon Name
+* Description
+* Discount Type:
+
+  * Percentage Discount (%)
+  * Fixed Amount Discount (₹)
+* Discount Value
+* Minimum Order Amount
+* Maximum Discount Amount (for percentage coupons)
+* Coupon Status (Active/Inactive)
+
+#### Coupon Restrictions
+
+* Expiry Date and Time
+* Usage Limit (Total Uses)
+* Per User Usage Limit
+* Applicable Products
+* Applicable Categories
+* Excluded Products
+* Excluded Categories
+
+#### Coupon Management
+
+* Create Coupon
+* Edit Coupon
+* Delete Coupon
+* Activate/Deactivate Coupon
+* View Coupon Usage Statistics
+
+#### Coupon Usage Tracking
+
+Display:
+
+* Total Times Used
+* Total Discount Given
+* Revenue Generated Through Coupon
+* Remaining Usage Count
+* Expired Status
+
+#### Customer Side
+
+* Coupon Input Field on Cart and Checkout Pages
+* Validate Coupon Before Applying
+* Show Discount Amount
+* Update Cart Total Instantly
+* Display Error Messages for Invalid or Expired Coupons
+
+---
+
+### Bulk Product Import/Export
+
+Create a Bulk Product Management section in the Admin Panel.
+
+#### Export Products
+
+Allow exporting all products into:
+
+* Excel (.xlsx)
+* CSV (.csv)
+
+Export fields:
+
+* Product Name
+* SKU
+* Category
+* Description
+* Price
+* Original Price
+* Stock Quantity
+* Product Image URL
+* Featured Product Status
+* Product Status
+
+#### Import Products
+
+Allow importing products using:
+
+* Excel (.xlsx)
+* CSV (.csv)
+
+Features:
+
+* Download Sample Import Template
+* Validate Data Before Import
+* Show Import Errors
+* Skip Duplicate Products
+* Update Existing Products Option
+* Bulk Create New Products
+
+#### Import Summary
+
+After import, display:
+
+* Total Records Processed
+* Successfully Imported
+* Updated Products
+* Failed Records
+* Error Details
+
+#### Inventory Integration
+
+* Imported stock should update inventory automatically.
+* Export should include current stock quantity.
+* Product images should support URL-based imports.
+
+#### Security & Performance
+
+* File Size Validation
+* Supported File Format Validation
+* Prevent Duplicate Imports
+* Loading Progress Indicator
+* Success and Error Notifications
+
+The UI should be responsive and work properly on mobile, tablet, laptop, and desktop devices.

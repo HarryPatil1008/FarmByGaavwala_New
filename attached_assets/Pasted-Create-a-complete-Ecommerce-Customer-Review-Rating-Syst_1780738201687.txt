@@ -1,0 +1,169 @@
+Create a complete Ecommerce Customer Review & Rating System similar to leading D2C brands such as FarmDidi.
+
+IMPORTANT:
+
+* Do NOT change existing backend functionality.
+* Do NOT break existing APIs.
+* Do NOT modify product management functionality.
+* Integrate the review system with existing products.
+* Every product should have its own reviews.
+
+Features Required:
+
+1. Product Rating System
+
+* 1 to 5 Star Rating
+* Average Rating Display
+* Total Rating Count
+* Rating Breakdown
+
+  * 5 Star Count
+  * 4 Star Count
+  * 3 Star Count
+  * 2 Star Count
+  * 1 Star Count
+* Percentage Distribution Chart
+
+2. Customer Review System
+
+* Customer can write a review
+* Customer can edit their own review
+* Customer can delete their own review
+* Customer can update rating
+* Customer can add review title
+* Customer can add detailed review text
+
+3. Review Media Upload
+
+* Upload review images
+* Upload multiple photos
+* Upload review videos
+* Preview uploaded files
+* Remove uploaded files before submitting
+
+4. Verified Purchase Reviews
+
+* Show "Verified Purchase" badge
+* Only customers who purchased the product can get this badge
+* Highlight verified reviews
+
+5. Review Filtering
+
+* Filter by:
+
+  * All Reviews
+  * 5 Star
+  * 4 Star
+  * 3 Star
+  * 2 Star
+  * 1 Star
+  * Verified Purchase
+  * With Photos
+  * With Videos
+
+6. Review Sorting
+
+* Most Recent
+* Oldest
+* Highest Rating
+* Lowest Rating
+* Most Helpful
+
+7. Helpful Voting System
+
+* Helpful button
+* Not Helpful button
+* Display helpful count
+* Prevent duplicate votes
+
+8. Customer Profile Display
+
+* Customer Name
+* Profile Avatar
+* Purchase Status
+* Review Date
+* Review Images
+* Review Videos
+
+9. Review Reply System
+
+* Admin can reply to reviews
+* Brand response section
+* Show reply date
+* Highlight official responses
+
+10. Review Moderation
+
+* Admin approval workflow
+* Spam detection
+* Report review option
+* Hide inappropriate reviews
+
+11. Customer Questions & Answers
+
+* Customers can ask questions
+* Admin can answer questions
+* Other customers can answer
+* Helpful voting for answers
+
+12. Review Analytics Dashboard
+
+* Average Product Rating
+* Total Reviews
+* Rating Trends
+* Review Growth Graph
+* Most Reviewed Products
+* Lowest Rated Products
+
+13. Product Details Page Integration
+    Display:
+
+* Average Rating
+* Star Rating
+* Review Count
+* Customer Reviews Section
+* Customer Photos & Videos
+* Write Review Button
+
+14. User Experience
+
+* Smooth animations
+* Modern cards
+* Premium ecommerce design
+* Mobile responsive
+* Infinite scroll or pagination
+* Skeleton loading states
+
+15. Notification System
+
+* Review submitted
+* Review approved
+* Review replied
+* Review updated
+* Review reported
+
+16. Security
+
+* Prevent fake reviews
+* Prevent duplicate reviews
+* Prevent spam submissions
+* Validate uploaded media
+
+17. SEO Benefits
+
+* Structured review schema
+* Rich snippets support
+* Search engine friendly ratings
+
+18. Admin Features
+
+* View all reviews
+* Approve reviews
+* Reject reviews
+* Reply to reviews
+* Delete reviews
+* Export reviews
+* Review analytics dashboard
+
+Final Goal:
+Create a professional, premium ecommerce review ecosystem similar to FarmDidi, Amazon, Flipkart, and other modern D2C brands where customers can rate products, upload photos/videos, edit reviews, interact with other reviews, and admins can manage everything from a dedicated dashboard.

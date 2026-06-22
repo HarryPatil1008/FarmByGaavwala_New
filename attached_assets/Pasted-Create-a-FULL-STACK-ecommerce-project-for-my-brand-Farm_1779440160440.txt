@@ -1,0 +1,225 @@
+Create a FULL STACK ecommerce project for my brand “FarmByGaavwala”.
+
+IMPORTANT GOAL:
+Keep ALL backend logic, APIs, database structure, and functionalities EXACTLY SAME as my existing FarmByGaavwala project.
+ONLY change the FRONTEND DESIGN, UI, and LOOK & FEEL.
+
+==================================================
+REFERENCE UI STYLE
+==================================================
+
+Take UI/UX inspiration from:
+:contentReference[oaicite:0]{index=0}
+
+BUT DO NOT COPY.
+
+We want:
+- Indian organic premium look
+- Rural + modern ecommerce blend
+- Emotional desi branding
+- Natural earthy design language
+
+==================================================
+WHAT SHOULD NOT CHANGE
+==================================================
+
+DO NOT change:
+- Backend APIs
+- Database schema (MongoDB / existing models)
+- Authentication logic (JWT, bcrypt)
+- Cart logic
+- Wishlist logic
+- Order system
+- Admin panel backend functions
+- Existing routes and controllers
+
+Everything backend must remain EXACT SAME.
+
+==================================================
+WHAT SHOULD CHANGE ONLY
+==================================================
+
+ONLY FRONTEND UI / UX MUST BE REDESIGNED:
+
+Make UI completely new with Indian organic premium theme.
+
+==================================================
+NEW DESIGN STYLE
+==================================================
+
+Theme:
+- Premium Indian organic ecommerce brand
+- Village + modern luxury fusion
+- Emotional farmer-to-customer storytelling
+
+Color Palette:
+- Warm Haldi Yellow
+- Leaf Green
+- Earth Brown
+- Jute Beige
+- Off White
+
+UI Style:
+- Soft rounded cards
+- Organic textures background
+- Smooth animations
+- Modern spacing system
+- Premium typography
+- Minimal but emotional design
+- Mobile-first responsive UI
+
+==================================================
+FRONTEND IMPROVEMENTS
+==================================================
+
+Redesign ALL frontend pages:
+
+1. HOME PAGE
+- Big hero section with Indian farm background
+- Emotional tagline about farmers & purity
+- CTA buttons (Shop Now / Explore)
+- Featured categories grid
+- Trending products slider
+- Farmer story section (very emotional design)
+- Customer testimonials
+- Instagram style gallery
+- Newsletter section
+
+2. PRODUCT LIST PAGE
+- Beautiful product cards
+- Hover animation
+- Wishlist icon
+- Add to cart button
+- Filter sidebar (category, price, rating)
+- Search bar UI improved
+
+3. PRODUCT DETAILS PAGE
+- Large image gallery
+- Organic story section of product
+- Ingredients section styled nicely
+- Ratings & reviews UI
+- Add to cart + buy now buttons
+- Related products slider
+
+4. CART PAGE
+- Clean modern cart UI
+- Quantity selector UI improved
+- Coupon section UI styled
+- Order summary card design
+
+5. CHECKOUT PAGE
+- Clean form design
+- Address input styled
+- Payment UI modernized
+- Order summary sticky card
+
+6. LOGIN / SIGNUP
+- Indian aesthetic background
+- Smooth form animations
+- Clean minimal UI
+
+7. USER DASHBOARD
+- Modern sidebar UI
+- Orders, wishlist, profile in clean cards
+
+8. ADMIN PANEL UI
+- Modern dashboard UI only (backend same)
+- Analytics cards
+- Product table improved design
+- Order status UI improved
+
+==================================================
+NAVBAR DESIGN
+==================================================
+
+- Sticky navbar
+- Logo “FarmByGaavwala”
+- Search bar
+- Wishlist icon
+- Cart icon
+- Login button
+- Smooth hover effects
+- Mobile hamburger menu
+
+==================================================
+FOOTER DESIGN
+==================================================
+
+- Indian rural story section
+- Quick links
+- Social media icons
+- Newsletter subscription
+- Clean modern layout
+
+==================================================
+ANIMATION STYLE
+==================================================
+
+Use:
+- Smooth fade-in animations
+- Hover scaling effects
+- Slide transitions
+- Framer motion (if React)
+- Subtle micro-interactions
+
+==================================================
+TECH REQUIREMENTS
+==================================================
+
+Frontend:
+- React.js (or existing framework)
+- Tailwind CSS
+- Axios for API calls
+- React Router
+
+Backend:
+- DO NOT TOUCH (keep same)
+
+Database:
+- DO NOT TOUCH (keep same MongoDB)
+
+==================================================
+RESPONSIVE DESIGN
+==================================================
+
+Must be:
+- Mobile friendly
+- Tablet optimized
+- Desktop premium UI
+
+==================================================
+PERFORMANCE
+==================================================
+
+- Optimized images
+- Lazy loading
+- Fast rendering
+- Clean component structure
+
+==================================================
+FINAL OUTPUT
+==================================================
+
+Only deliver:
+- Redesigned frontend UI code
+- Same backend integration
+- Same APIs working without changes
+- Improved UI/UX only
+
+==================================================
+SUMMARY
+==================================================
+
+KEEP:
+✔ Backend
+✔ Database
+✔ APIs
+✔ Logic
+
+CHANGE ONLY:
+✔ Frontend design
+✔ UI/UX
+✔ Theme
+✔ Styling
+
+Make it feel like a PREMIUM INDIAN ORGANIC BRAND similar to FarmDidi but unique and modern for “FarmByGaavwala”.

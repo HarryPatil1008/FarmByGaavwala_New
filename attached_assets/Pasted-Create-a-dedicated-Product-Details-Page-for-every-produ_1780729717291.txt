@@ -1,0 +1,93 @@
+Create a dedicated Product Details Page for every product.
+
+Requirements:
+
+- When a user clicks on any product card, redirect them to a separate Product Details Page.
+- Create dynamic routing so every product opens its own page using the product ID or slug.
+- Do NOT change any backend APIs or database structure.
+- Fetch product data using existing APIs and functionality.
+
+Product Details Page Layout:
+
+1. Product Gallery
+- Large main product image
+- Thumbnail image gallery below
+- Image zoom on hover/click
+- Mobile-friendly image slider
+
+2. Product Information
+- Product Name
+- Product Category
+- Product Description
+- Product Price
+- MRP
+- Discount Percentage (if applicable)
+- Availability Status (In Stock / Out of Stock)
+- Product SKU (if available)
+
+3. Purchase Section
+- Quantity Selector (+ / -)
+- Add to Cart Button
+- Buy Now Button
+- Wishlist Button (UI ready)
+- Stock Availability Message
+
+4. Product Description Section
+- Detailed product description
+- Ingredients
+- Features
+- Benefits
+- Storage Instructions
+- Manufacturing Details
+- Expiry Information
+
+5. Product Highlights
+- 100% Natural
+- Freshly Packed
+- No Artificial Colors
+- Premium Quality
+- Any custom highlights from product data
+
+6. Delivery Information
+- Estimated delivery information
+- Shipping details
+- Return policy section
+
+7. Related Products Section
+- Display products from the same category
+- Show 4–8 related products
+- Product image
+- Product name
+- Product price
+- Quick Add to Cart button
+- Clicking related product should open its own Product Details Page
+
+8. Customer Reviews Section
+- Review UI (if review functionality exists)
+- Average rating display
+- Customer feedback cards
+
+9. Responsive Design
+- Fully responsive on Mobile, Tablet, Laptop, and Desktop
+- Premium ecommerce design
+- Modern card layouts
+- Smooth animations
+- Professional spacing and typography
+
+10. SEO Friendly
+- Dynamic page title
+- Dynamic meta description
+- Product slug-based URL
+
+Example URL Structure:
+- /product/banana-chips
+- /product/masala-banana-chips
+- /product/product-id
+
+Important:
+- Do NOT modify backend logic.
+- Do NOT change APIs.
+- Do NOT change database schema.
+- Use existing product data.
+- Create a premium ecommerce-style Product Details Page similar to leading ecommerce websites.
+- Maintain compatibility with all existing functionality.
